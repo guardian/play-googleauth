@@ -28,7 +28,7 @@ def projectWithPlayVersion(playVersion: PlayVersion) =
       "com.google.guava" % "guava" % "33.7.2-jre", // CVE-2026-102554: uncontrolled memory allocation during deserialisation.
       commonsCodec,
       "org.scalatest" %% "scalatest" % "3.2.20" % Test,
-      "software.amazon.awssdk" % "ssm" % "2.57.1" % Test
+      "software.amazon.awssdk" % "ssm" % "2.57.13" % Test
     ) ++ googleDirectoryAPI ++ playVersion.playLibs,
 
     artifactPomMetadataSettings
